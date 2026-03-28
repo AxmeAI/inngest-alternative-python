@@ -1,7 +1,5 @@
 # Inngest Alternative - Python
 
-AXME is a coordination infrastructure for durable execution of long-running intents across distributed systems.
-
 Inngest gives you event-driven functions with built-in queues. But it only supports machine-to-machine steps. Need a human approval in the middle? Need to fan out to multiple agents? Need delivery mode control? Build it yourself. AXME handles all of this at the protocol level.
 
 > **Alpha** - Built with [AXME](https://github.com/AxmeAI/axme) (AXP Intent Protocol).
